@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "api": 1,
-  "id": "example.pirate",
+  "id": "playac.pirate-talk",
   "name": "Pirate Talk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     "Play AC Online"
   ],

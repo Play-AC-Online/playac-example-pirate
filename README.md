@@ -60,7 +60,7 @@ Bells stay Bells, and villagers and items keep their names.
 ## Install
 
 In Play AC Online open **Settings**, then **Mods**. Paste
-`github.com/Play-AC-Online/playac-example-pirate@v1.0.0` into **Install from a
+`github.com/Play-AC-Online/playac-example-pirate@v1.0.1` into **Install from a
 GitHub link** and choose **Install**. Save your game and restart: the text is
 built once, when the game starts. Only one language pack runs at a time.
 
@@ -70,15 +70,17 @@ folder and add the ZIP it makes in the same tab.
 ## Make your own
 
 1. Copy the repository to your own account.
-2. Change `"id"` in `mod.json` to your own, like `yourname.my-dialect`. Ids
-   that start with `example.` are kept for these examples.
+2. Change `"id"` in `mod.json` to your own, like `yourname.my-dialect`. Put your
+   own account id in `playaconline.txt`, or delete that file: it shows the
+   site whose repository this is when you submit a pack to its list.
 3. Change the rules. Short words do the most work, because the game breaks its
    lines often and a rule never sees past a line break.
 4. Run `playac-mod check`, play with it, and read what people say.
 5. Tag the commit with the version, like `v1.0.0`.
 
 Language packs are not uploaded to the mod list. They live on GitHub, and
-players install them from there. The guide is at
+players install them from there. You can submit yours to the list of community
+language packs, in the same tab. The guide is at
 [playaconline.com/modding/guides/language-packs](https://playaconline.com/modding/guides/language-packs/).
 
 `media/` holds the pictures above, with their captions in `media/media.json`,
