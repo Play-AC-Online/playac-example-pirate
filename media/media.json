@@ -1,0 +1,20 @@
+{
+  "stills": [
+    {
+      "file": "before.webp",
+      "caption": "Before: Tom Nook's hello with no mods."
+    },
+    {
+      "file": "shop-greeting.webp",
+      "caption": "After: the same hello with Pirate Talk."
+    },
+    {
+      "file": "villager.webp",
+      "caption": "Twiggy, met for the first time. \"You\" is \"ye\" and \"friends\" are \"mateys\"; \"cheepers\" is still her own word."
+    },
+    {
+      "file": "board.webp",
+      "caption": "The notice board's own posts change too: \"is\", \"yes\", \"your\" and \"and\" in one notice."
+    }
+  ]
+}

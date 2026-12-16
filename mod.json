@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "api": 1,
+  "id": "example.pirate",
+  "name": "Pirate Talk",
+  "version": "1.0.0",
+  "authors": [
+    "Play AC Online"
+  ],
+  "description": "Everyone in town talks like a pirate: the villagers, Tom Nook, the letters in your mailbox and the choices you give back. The mod holds only a list of words to swap. The game applies it to the text on your own disc when it starts, so switch the mod off and the town talks as it always did.",
+  "scope": "client",
+  "content": {
+    "language": "language"
+  },
+  "assets_original": true
+}
